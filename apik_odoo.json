@@ -1,5 +1,35 @@
 [
   {
+    "id": 1473368155,
+    "last_updated": "2026-12-29T14:07:13.228482Z",
+    "name": "20.0-20261229-enterprise",
+    "org": "apik",
+    "repo": "odoo",
+    "image": "apik/odoo:20.0-20261229-enterprise",
+    "full_size": 720551008,
+    "digest": "sha256:8e0ca4ba82f98a163e1154d6d3c183476dcad4832f1e5527a964958d6fa4ebcb",
+    "state": "new",
+    "collection": "production",
+    "version": 20,
+    "edition": "enterprise",
+    "release": "20261229"
+  },
+  {
+    "id": 1473367832,
+    "last_updated": "2026-12-29T14:07:06.178443Z",
+    "name": "20.0-20261229",
+    "org": "apik",
+    "repo": "odoo",
+    "image": "apik/odoo:20.0-20261229",
+    "full_size": 599721887,
+    "digest": "sha256:398a95e55043d05b710a33de22d2714644fc3e245982737f102360f49457f087",
+    "state": "new",
+    "collection": "production",
+    "version": 20,
+    "edition": "community",
+    "release": "20261229"
+  },
+  {
     "id": 1461489413,
     "last_updated": "2026-12-20T21:03:56.540883Z",
     "name": "20.0-20261220-enterprise",
